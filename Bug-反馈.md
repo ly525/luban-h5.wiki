@@ -1,0 +1,2 @@
+- [ ] 弹框预览时，engine.js 缺失，需要在 readme 中说明 如何构建 engine.js
+- [ ] 在 readme 中补充后端API的使用说明
