@@ -3,9 +3,9 @@ Welcome to the luban-h5 wiki!
 这里是 鲁班H5 的维基百科
 
 ### zh Wiki 将会主要包含以下几部分内容
-1. 鲁班H5 相关资源导航
-2. 鲁班H5 原理解析系列文章
-3. Roadmap
+1. [鲁班H5 相关资源导航](https://github.com/ly525/luban-h5/wiki/Links-&-%E8%B5%84%E6%BA%90%E5%AF%BC%E8%88%AA)
+2. [鲁班H5 原理解析系列文章](https://juejin.im/user/5697b4cb60b2866d9cfd1508)
+3. [Roadmap](https://github.com/ly525/luban-h5/wiki/Roadmap)
 4. 其它暂时没有想好的部分
 
 ### en wiki will inlcudes:
